@@ -5,5 +5,3 @@ The project implements a Variational Autoencoder (VAE)-based anomaly detection m
 The approach achieves 85% NLOS detection accuracy and improves tracking precision by ~25%, demonstrating robust generalization across real-world environments.
 
 Developed within the GEO-5G Testbed at EURECOM, as part of the Digital Security & Wireless Communication research program.
-
-TEST
