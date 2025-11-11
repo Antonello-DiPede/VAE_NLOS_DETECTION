@@ -10,9 +10,22 @@ Developed within the GEO-5G Testbed at EURECOM, as part of the Digital Security 
 
 - Python 3.13.1 because scikit-image doesn't work on Python 3.14 version.
 
-## Dataset
+## Setup
 
-## Install dependencies 
+1.  **Clone the repository:**
 
-- pip install requirements.txt
-- pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+2.  **Navigate to the project directory:**
+
+3.  **Create a virtual environment (recommended):**
+
+    ```bash
+    python3 -m venv venv
+    source venv/bin/activate  # On Linux/macOS
+    venv\Scripts\activate  # On Windows
+    ```
+
+4.  **Install dependencies:**
+
+    ```bash
+    pip install -r requirements.txt
+    ```
