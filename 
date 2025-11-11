@@ -1,0 +1,47 @@
+[33mcommit 1b1931e8f6ccb310379c2531469493615e7c7056[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature/01-vae-model-definition[m[33m)[m
+Author: candido <simone-pio.candido@eurecom.fr>
+Date:   Tue Nov 11 16:57:36 2025 +0100
+
+    train model
+
+[33mcommit 8c6bfe443f896e9d8b8488ac149d1aab2275d32e[m
+Author: candido <simone-pio.candido@eurecom.fr>
+Date:   Tue Nov 11 14:53:21 2025 +0100
+
+    first implementation of encoder, decoder, loss function, sampling of latent space for beta-vae
+
+[33mcommit d4e9d6512396c7b2ab9c67378b4d8bebd4351c18[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m
+Author: candido <simone-pio.candido@eurecom.fr>
+Date:   Tue Nov 11 10:28:51 2025 +0100
+
+    update requirements.txt, readme, .gitignore, add notebooks folder
+
+[33mcommit facf10147190d6f62249ff680e274724095ab8ab[m
+Author: s347895 <s347895@studenti.polito.it>
+Date:   Sun Nov 9 19:12:13 2025 +0100
+
+    Inital Setup
+
+[33mcommit 7bd125aa8bacc731f86458e6fb687f950fae0c26[m
+Author: s347895 <s347895@studenti.polito.it>
+Date:   Sun Nov 9 18:15:36 2025 +0100
+
+    Test Push Antonello
+
+[33mcommit 4fca32cc25e1f421738b5e8a7dda43eac9376bd1[m
+Author: s347895 <s347895@studenti.polito.it>
+Date:   Sun Nov 9 18:15:04 2025 +0100
+
+    Test Push Antonello
+
+[33mcommit c1b149508d4d3d1a0e5874d3519fe187ed556c18[m[33m ([m[1;32mdata-loader[m[33m)[m
+Author: candido <simone-pio.candido@eurecom.fr>
+Date:   Sun Nov 9 17:07:45 2025 +0100
+
+    add some stuffs
+
+[33mcommit 73815a85096841cc0d9b61d2ea06351d1d39beaf[m
+Author: candido <simone-pio.candido@eurecom.fr>
+Date:   Sun Nov 9 16:56:28 2025 +0100
+
+    initial commit
