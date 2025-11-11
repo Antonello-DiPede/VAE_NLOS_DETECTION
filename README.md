@@ -5,3 +5,14 @@ The project implements a Variational Autoencoder (VAE)-based anomaly detection m
 The approach achieves 85% NLOS detection accuracy and improves tracking precision by ~25%, demonstrating robust generalization across real-world environments.
 
 Developed within the GEO-5G Testbed at EURECOM, as part of the Digital Security & Wireless Communication research program.
+
+## Prerequisetes
+
+- Python 3.13.1 because scikit-image doesn't work on Python 3.14 version.
+
+## Dataset
+
+## Install dependencies 
+
+- pip install requirements.txt
+- pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
