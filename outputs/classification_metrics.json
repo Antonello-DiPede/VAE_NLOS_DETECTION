@@ -1,20 +1,26 @@
 {
-    "threshold": 0.7044022679328918,
-    "accuracy": 0.535849171539961,
-    "precision": 0.683421893168872,
-    "recall": 0.6572904869762174,
-    "f1_score": 0.6701015305349295,
+    "threshold": 2.2599120140075684,
+    "accuracy": 0.8495217285184625,
+    "precision": 0.8463588881551299,
+    "recall": 0.9978624009060023,
+    "f1_score": 0.9158876076011044,
     "confusion_matrix": [
         [
-            6348,
-            21508
+            2603,
+            12796
         ],
         [
-            24209,
-            46431
+            151,
+            70489
         ]
     ],
-    "total_samples": 98496,
-    "los_samples": 27856,
-    "nlos_samples": 70640
+    "total_samples": 86039,
+    "los_samples": 15399,
+    "nlos_samples": 70640,
+    "data_split": {
+        "train": 61593,
+        "validation": 15399,
+        "test_los": 15399,
+        "test_nlos": 70640
+    }
 }
