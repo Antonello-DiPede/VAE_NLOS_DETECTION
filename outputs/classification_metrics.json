@@ -1,26 +1,29 @@
 {
-    "threshold": 2.2599120140075684,
-    "accuracy": 0.8495217285184625,
-    "precision": 0.8463588881551299,
-    "recall": 0.9978624009060023,
-    "f1_score": 0.9158876076011044,
+    "threshold": 2.459228515625,
+    "threshold_optimized_on": "validation_set",
+    "accuracy": 0.8788889024078648,
+    "precision": 0.8770909452439539,
+    "recall": 0.9990939977349943,
+    "f1_score": 0.9341257130755893,
     "confusion_matrix": [
         [
-            2603,
-            12796
+            1659,
+            9890
         ],
         [
-            151,
-            70489
+            64,
+            70576
         ]
     ],
-    "total_samples": 86039,
-    "los_samples": 15399,
-    "nlos_samples": 70640,
+    "total_test_samples": 82189,
+    "los_test_samples": 11549,
+    "nlos_test_samples": 70640,
     "data_split": {
-        "train": 61593,
-        "validation": 15399,
-        "test_los": 15399,
+        "train": 53925,
+        "validation": 11518,
+        "test_los": 11549,
         "test_nlos": 70640
-    }
+    },
+    "split_ratio": "70/15/15",
+    "note": "Test set was NEVER seen during training or hyperparameter tuning"
 }
