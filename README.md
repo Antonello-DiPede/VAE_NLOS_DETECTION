@@ -34,3 +34,4 @@ Developed within the GEO-5G Testbed at EURECOM, as part of the Digital Security 
 - https://lilianweng.github.io/posts/2018-08-12-vae/
 - https://www.codecademy.com/article/variational-autoencoder-tutorial-vaes-explained
 - https://pyimagesearch.com/2023/10/02/a-deep-dive-into-variational-autoencoders-with-pytorch/
+- https://www.codecademy.com/article/variational-autoencoder-tutorial-vaes-explained
