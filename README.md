@@ -6,6 +6,23 @@ The approach achieves 85% NLOS detection accuracy and improves tracking precisio
 
 Developed within the GEO-5G Testbed at EURECOM, as part of the Digital Security & Wireless Communication research program.
 
+## Table Of Contents
+
+<!-- TOC -->
+
+- [AI/ML Methods for UE Positioning in 5G O-RAN Framework](#aiml-methods-for-ue-positioning-in-5g-o-ran-framework)
+    - [Table Of Contents](#table-of-contents)
+    - [Paper](#paper)
+    - [Prerequisetes](#prerequisetes)
+    - [Setup](#setup)
+    - [Referenceses](#referenceses)
+
+<!-- /TOC -->
+
+## Paper
+
+The implementation of the beta-vae is inspired by the following paper: [Estimating TOA Reliability With Variational Autoencoders](https://ieeexplore.ieee.org/document/9503384)
+
 ## Prerequisetes
 
 - Python 3.13.1 because scikit-image doesn't work on Python 3.14 version.
