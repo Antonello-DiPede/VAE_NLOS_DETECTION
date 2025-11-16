@@ -13,6 +13,7 @@ Developed within the GEO-5G Testbed at EURECOM, as part of the Digital Security 
 - [AI/ML Methods for UE Positioning in 5G O-RAN Framework](#aiml-methods-for-ue-positioning-in-5g-o-ran-framework)
     - [Table Of Contents](#table-of-contents)
     - [Paper](#paper)
+    - [Dataset](#dataset)
     - [Prerequisetes](#prerequisetes)
     - [Setup](#setup)
     - [Referenceses](#referenceses)
@@ -22,6 +23,22 @@ Developed within the GEO-5G Testbed at EURECOM, as part of the Digital Security 
 ## Paper
 
 The implementation of the beta-vae is inspired by the following paper: [Estimating TOA Reliability With Variational Autoencoders](https://ieeexplore.ieee.org/document/9503384)
+
+## Dataset
+
+The dataset recorder on 1 RU that has 4 antennas. There are 2 antennas that are always LoS and 2 that are always NLoS. See if you can find features mostly based on the power of each CIR to identify which antennas belongs to which class. In the los files, we only have los; and in the nlos files, the measurements are always nlos.
+
+Link: https://drive.google.com/file/d/1pID7Aqy1y4qwL7Nx4MKLVdHahFIcEipk/view?usp=drivesdk
+
+The LOS dataset is composed of **76,992 CIR samples** obtained from three raw files:
+
+* `srsT_los1_ru3_181224.raw` → **25,136** CIRs
+* `srsT_los2_ru3_181224.raw` → **24,000** CIRs
+* `srsT_los3_ru3_181224.raw` → **27,856** CIRs
+
+The NLOS test set consists of **189,840 CIR samples**.
+
+Each sample here contains 1024 samples.
 
 ## Prerequisetes
 
