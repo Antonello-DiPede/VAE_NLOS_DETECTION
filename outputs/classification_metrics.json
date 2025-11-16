@@ -1,20 +1,20 @@
 {
-    "threshold": 0.8054776787757874,
+    "threshold": 1.3405933380126953,
     "threshold_optimized_on": "validation_set_balanced",
     "test_set_balance": "50_50_LOS_NLOS",
     "paper_citation": "Stahlke et al. (2022), Section V-A: balanced test data set",
-    "accuracy": 0.8114122434842843,
-    "precision": 0.8150678931230837,
-    "recall": 0.8056108754004676,
-    "f1_score": 0.8103117923706671,
+    "accuracy": 0.6874621179322885,
+    "precision": 0.6195076175756238,
+    "recall": 0.971772447830981,
+    "f1_score": 0.7566492499578628,
     "confusion_matrix": [
         [
-            9438,
-            2111
+            4656,
+            6893
         ],
         [
-            2245,
-            9304
+            326,
+            11223
         ]
     ],
     "total_test_samples": 23098,
@@ -26,7 +26,7 @@
         "validation": 11518,
         "test_los": 11549,
         "test_nlos_sampled": 11549,
-        "test_nlos_available": 70640
+        "test_nlos_available": 189840
     },
     "split_ratio": "70/15/15",
     "note": "Test set is BALANCED (50% LOS, 50% NLOS) following paper methodology. Test data was NEVER seen during training or hyperparameter tuning."
