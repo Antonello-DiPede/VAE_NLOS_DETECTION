@@ -1,18 +1,18 @@
 {
-    "threshold": 0.4242734909057617,
+    "threshold": 0.4124734103679657,
     "threshold_optimized_on": "validation_set",
-    "accuracy": 0.9790349351881126,
-    "precision": 0.9883406945345697,
-    "recall": 0.9894383906119028,
-    "f1_score": 0.9888892379546145,
+    "accuracy": 0.9776122352197281,
+    "precision": 0.9886099049776603,
+    "recall": 0.9876362112321878,
+    "f1_score": 0.9881228182361389,
     "confusion_matrix": [
         [
-            2331,
-            557
+            2345,
+            543
         ],
         [
-            504,
-            47216
+            590,
+            47130
         ]
     ],
     "total_test_samples": 50608,
