@@ -11,68 +11,68 @@
                 {
                     "index": 4,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 1.237554669380188,
-                    "score_after": 0.22594206035137177
+                    "score_before": 1.237196445465088,
+                    "score_after": 0.22624027729034424
                 },
                 {
                     "index": 5,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.22594206035137177,
-                    "score_after": 0.5164737701416016
+                    "score_before": 0.22624027729034424,
+                    "score_after": 0.5136463046073914
                 },
                 {
                     "index": 6,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.5164737701416016,
-                    "score_after": 0.3775607645511627
+                    "score_before": 0.5136463046073914,
+                    "score_after": 0.3770796060562134
                 },
                 {
                     "index": 7,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.3775607645511627,
-                    "score_after": 0.9965921640396118
+                    "score_before": 0.3770796060562134,
+                    "score_after": 0.9941470623016357
                 },
                 {
                     "index": 757,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.7207180857658386,
-                    "score_after": 0.044779468327760696
+                    "score_before": 0.7183094620704651,
+                    "score_after": 0.046052999794483185
                 },
                 {
                     "index": 760,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.34826090931892395,
-                    "score_after": 0.7362267971038818
+                    "score_before": 0.34292057156562805,
+                    "score_after": 0.7313041687011719
                 },
                 {
                     "index": 761,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.7362267971038818,
-                    "score_after": 0.3730044662952423
+                    "score_before": 0.7313041687011719,
+                    "score_after": 0.35831740498542786
                 },
                 {
                     "index": 762,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.3730044662952423,
-                    "score_after": 0.8386004567146301
+                    "score_before": 0.35831740498542786,
+                    "score_after": 0.8478485941886902
                 },
                 {
                     "index": 766,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.7267791628837585,
-                    "score_after": 0.37000980973243713
+                    "score_before": 0.7268282175064087,
+                    "score_after": 0.3596614897251129
                 },
                 {
                     "index": 767,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.37000980973243713,
-                    "score_after": 0.7264702320098877
+                    "score_before": 0.3596614897251129,
+                    "score_after": 0.7334973216056824
                 },
                 {
                     "index": 770,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.5406113862991333,
-                    "score_after": 0.03199004754424095
+                    "score_before": 0.5415985584259033,
+                    "score_after": 0.03151467442512512
                 }
             ]
         },
@@ -83,32 +83,32 @@
                 {
                     "index": 758,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.576809823513031,
-                    "score_after": 0.15476755797863007
+                    "score_before": 0.5836145281791687,
+                    "score_after": 0.15359832346439362
                 },
                 {
                     "index": 759,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.15476755797863007,
-                    "score_after": 0.5694071054458618
+                    "score_before": 0.15359832346439362,
+                    "score_after": 0.5669952034950256
                 },
                 {
                     "index": 760,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.5694071054458618,
-                    "score_after": 0.11256882548332214
+                    "score_before": 0.5669952034950256,
+                    "score_after": 0.11056168377399445
                 },
                 {
                     "index": 761,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.11256882548332214,
-                    "score_after": 0.8435364365577698
+                    "score_before": 0.11056168377399445,
+                    "score_after": 0.8493688702583313
                 },
                 {
                     "index": 770,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 1.0166224241256714,
-                    "score_after": 0.12847395241260529
+                    "score_before": 1.0291836261749268,
+                    "score_after": 0.1297069787979126
                 }
             ]
         },
@@ -119,44 +119,44 @@
                 {
                     "index": 4,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.6440483927726746,
-                    "score_after": 0.18586109578609467
+                    "score_before": 0.6444067358970642,
+                    "score_after": 0.18484701216220856
                 },
                 {
                     "index": 7,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.2026190608739853,
-                    "score_after": 1.5475184917449951
+                    "score_before": 0.20287682116031647,
+                    "score_after": 1.5488585233688354
                 },
                 {
                     "index": 757,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.5137300491333008,
-                    "score_after": 0.2436530739068985
+                    "score_before": 0.5109994411468506,
+                    "score_after": 0.2483265995979309
                 },
                 {
                     "index": 762,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.02933857962489128,
-                    "score_after": 0.46443676948547363
+                    "score_before": 0.02933417819440365,
+                    "score_after": 0.465433269739151
                 },
                 {
                     "index": 763,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.46443676948547363,
-                    "score_after": 0.2603629231452942
+                    "score_before": 0.465433269739151,
+                    "score_after": 0.2626861333847046
                 },
                 {
                     "index": 764,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.2603629231452942,
-                    "score_after": 0.5229343771934509
+                    "score_before": 0.2626861333847046,
+                    "score_after": 0.5300517082214355
                 },
                 {
                     "index": 765,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.5229343771934509,
-                    "score_after": 0.03750557824969292
+                    "score_before": 0.5300517082214355,
+                    "score_after": 0.03752584010362625
                 }
             ]
         },
@@ -167,56 +167,56 @@
                 {
                     "index": 4,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.9469885230064392,
-                    "score_after": 0.20554867386817932
+                    "score_before": 0.9486201405525208,
+                    "score_after": 0.20866653323173523
                 },
                 {
                     "index": 5,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.20554867386817932,
-                    "score_after": 0.7948599457740784
+                    "score_before": 0.20866653323173523,
+                    "score_after": 0.7972564697265625
                 },
                 {
                     "index": 6,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.7948599457740784,
-                    "score_after": 0.22355040907859802
+                    "score_before": 0.7972564697265625,
+                    "score_after": 0.22360439598560333
                 },
                 {
                     "index": 7,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.22355040907859802,
-                    "score_after": 0.7863914966583252
+                    "score_before": 0.22360439598560333,
+                    "score_after": 0.7922949194908142
                 },
                 {
                     "index": 217,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 1.6266653537750244,
-                    "score_after": 0.36482200026512146
+                    "score_before": 1.6296584606170654,
+                    "score_after": 0.3701604902744293
                 },
                 {
                     "index": 218,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.36482200026512146,
-                    "score_after": 0.8682261109352112
+                    "score_before": 0.3701604902744293,
+                    "score_after": 0.8692449331283569
                 },
                 {
                     "index": 757,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.384226530790329,
-                    "score_after": 0.03564678505063057
+                    "score_before": 0.38865864276885986,
+                    "score_after": 0.03557458519935608
                 },
                 {
                     "index": 762,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.03779611736536026,
-                    "score_after": 0.5178245306015015
+                    "score_before": 0.0374414324760437,
+                    "score_after": 0.5181792974472046
                 },
                 {
                     "index": 763,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.5178245306015015,
-                    "score_after": 0.22158876061439514
+                    "score_before": 0.5181792974472046,
+                    "score_after": 0.22231964766979218
                 }
             ]
         }
