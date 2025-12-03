@@ -1,30 +1,42 @@
 {
     "file": "srsT_4trp_los_nlos.raw",
     "total_measurements": 1358,
-    "threshold_used": 0.3780420422554016,
+    "threshold_used": 0.4434361755847931,
     "analysis_method": "per_antenna_independent",
     "antenna_transitions": {
         "antenna_1": {
-            "los_count": 767,
-            "nlos_count": 591,
+            "los_count": 766,
+            "nlos_count": 592,
             "transitions": [
+                {
+                    "index": 300,
+                    "type": "LoS\u2192NLoS",
+                    "score_before": 1.4837368726730347,
+                    "score_after": 0.3226550817489624
+                },
+                {
+                    "index": 301,
+                    "type": "NLoS\u2192LoS",
+                    "score_before": 0.3226550817489624,
+                    "score_after": 0.8719520568847656
+                },
                 {
                     "index": 757,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.6785809993743896,
-                    "score_after": 0.04786035418510437
+                    "score_before": 0.7225989699363708,
+                    "score_after": 0.03967411816120148
                 },
                 {
                     "index": 760,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.3394964635372162,
-                    "score_after": 0.7367671728134155
+                    "score_before": 0.26915088295936584,
+                    "score_after": 0.7329753041267395
                 },
                 {
                     "index": 770,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.5488051176071167,
-                    "score_after": 0.03754569590091705
+                    "score_before": 0.503418505191803,
+                    "score_after": 0.027432722970843315
                 }
             ]
         },
@@ -35,80 +47,92 @@
                 {
                     "index": 758,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.556461751461029,
-                    "score_after": 0.06708571314811707
+                    "score_before": 0.5401772856712341,
+                    "score_after": 0.08057025820016861
                 },
                 {
                     "index": 759,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.06708571314811707,
-                    "score_after": 0.537773847579956
+                    "score_before": 0.08057025820016861,
+                    "score_after": 0.5507284998893738
                 },
                 {
                     "index": 760,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.537773847579956,
-                    "score_after": 0.06385236233472824
+                    "score_before": 0.5507284998893738,
+                    "score_after": 0.06162476912140846
                 },
                 {
                     "index": 761,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.06385236233472824,
-                    "score_after": 0.8033207058906555
+                    "score_before": 0.06162476912140846,
+                    "score_after": 0.7939275503158569
                 },
                 {
                     "index": 770,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.9928525686264038,
-                    "score_after": 0.07294712215662003
+                    "score_before": 1.053351879119873,
+                    "score_after": 0.10716967284679413
                 }
             ]
         },
         "antenna_3": {
-            "los_count": 758,
-            "nlos_count": 600,
+            "los_count": 757,
+            "nlos_count": 601,
             "transitions": [
                 {
                     "index": 4,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.7173436880111694,
-                    "score_after": 0.07859372347593307
+                    "score_before": 0.7281914353370667,
+                    "score_after": 0.16034556925296783
                 },
                 {
                     "index": 5,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.07859372347593307,
-                    "score_after": 0.6362454891204834
+                    "score_before": 0.16034556925296783,
+                    "score_after": 0.5748274326324463
+                },
+                {
+                    "index": 6,
+                    "type": "LoS\u2192NLoS",
+                    "score_before": 0.5748274326324463,
+                    "score_after": 0.24744154512882233
+                },
+                {
+                    "index": 7,
+                    "type": "NLoS\u2192LoS",
+                    "score_before": 0.24744154512882233,
+                    "score_after": 1.2392696142196655
                 },
                 {
                     "index": 757,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.6027787327766418,
-                    "score_after": 0.11250706762075424
+                    "score_before": 0.6060695052146912,
+                    "score_after": 0.08720234781503677
                 },
                 {
                     "index": 762,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.035388194024562836,
-                    "score_after": 0.45380452275276184
+                    "score_before": 0.02679213508963585,
+                    "score_after": 0.46168652176856995
                 },
                 {
                     "index": 763,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.45380452275276184,
-                    "score_after": 0.20488253235816956
+                    "score_before": 0.46168652176856995,
+                    "score_after": 0.29563942551612854
                 },
                 {
                     "index": 764,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.20488253235816956,
-                    "score_after": 0.5380189418792725
+                    "score_before": 0.29563942551612854,
+                    "score_after": 0.5021393299102783
                 },
                 {
                     "index": 765,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.5380189418792725,
-                    "score_after": 0.045939069241285324
+                    "score_before": 0.5021393299102783,
+                    "score_after": 0.05516883730888367
                 }
             ]
         },
@@ -119,32 +143,32 @@
                 {
                     "index": 217,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 1.5995806455612183,
-                    "score_after": 0.35588982701301575
+                    "score_before": 1.633591890335083,
+                    "score_after": 0.3386709690093994
                 },
                 {
                     "index": 218,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.35588982701301575,
-                    "score_after": 1.0796103477478027
+                    "score_before": 0.3386709690093994,
+                    "score_after": 0.9372102618217468
                 },
                 {
                     "index": 757,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.4190658926963806,
-                    "score_after": 0.04270496219396591
+                    "score_before": 0.4448506534099579,
+                    "score_after": 0.0351012758910656
                 },
                 {
                     "index": 762,
                     "type": "NLoS\u2192LoS",
-                    "score_before": 0.06478916108608246,
-                    "score_after": 0.5037816166877747
+                    "score_before": 0.04434582218527794,
+                    "score_after": 0.4954962134361267
                 },
                 {
                     "index": 763,
                     "type": "LoS\u2192NLoS",
-                    "score_before": 0.5037816166877747,
-                    "score_after": 0.16365918517112732
+                    "score_before": 0.4954962134361267,
+                    "score_after": 0.15556849539279938
                 }
             ]
         }
