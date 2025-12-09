@@ -1,16 +1,16 @@
 {
-    "threshold": 0.4437043368816376,
+    "threshold": 0.4424901008605957,
     "threshold_optimized_on": "validation_set_balanced",
     "test_set_balance": "50_50_LOS_NLOS",
     "paper_citation": "Stahlke et al. (2022), Section V-A: balanced test data set",
-    "accuracy": 0.8897160664819944,
-    "precision": 0.8274658132091941,
+    "accuracy": 0.8898891966759003,
+    "precision": 0.8277066356228172,
     "recall": 0.9847645429362881,
-    "f1_score": 0.8992885375494071,
+    "f1_score": 0.8994307400379506,
     "confusion_matrix": [
         [
-            2295,
-            593
+            2296,
+            592
         ],
         [
             44,
