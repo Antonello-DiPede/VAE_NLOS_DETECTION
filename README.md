@@ -74,7 +74,7 @@ Before deploying the xApp, the trained PyTorch model must be converted to TorchS
 
 2.  **Run the conversion script:**
 ```bash
-    python model_conversion.py
+    python convert_to_torchscript.py
 ```
     
     The script automatically loads `../outputs/best_model.pth` and generates `vae_nlos_model.pt` in the `outputs/` directory.
