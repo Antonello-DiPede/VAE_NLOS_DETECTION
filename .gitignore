@@ -4,3 +4,4 @@ data/raw/nlos
 *.h5
 
 .venv/
+*.DS_Store
