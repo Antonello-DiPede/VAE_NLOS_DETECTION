@@ -63,6 +63,29 @@ Each sample here contains 1024 samples.
     ```bash
     pip install -r requirements.txt
     ```
+### Model Conversion to TorchScript
+
+Before deploying the xApp, the trained PyTorch model must be converted to TorchScript format (`.pt`) for C++ inference compatibility.
+
+1.  **Navigate to the notebooks directory:**
+```bash
+    cd notebooks
+```
+
+2.  **Run the conversion script:**
+```bash
+    python model_conversion.py
+```
+    
+    The script automatically loads `../outputs/best_model.pth` and generates `vae_nlos_model.pt` in the `outputs/` directory.
+
+3.  **Verify the conversion:**
+    The converted model `outputs/vae_nlos_model.pt` will be available, ready to be loaded by the PyTorch C++ API (LibTorch).
+
+### xApp Deployment with FlexRIC
+
+
+### Integration with RFsim
 
 ## Referenceses
 - https://lilianweng.github.io/posts/2018-08-12-vae/
