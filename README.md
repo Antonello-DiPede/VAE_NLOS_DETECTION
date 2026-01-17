@@ -82,10 +82,10 @@ Before deploying the xApp, the trained PyTorch model must be converted to TorchS
 3.  **Verify the conversion:**
     The converted model `outputs/vae_nlos_model.pt` will be available, ready to be loaded by the PyTorch C++ API (LibTorch).
 
-### xApp Deployment with FlexRIC
+### [xApp Deployment with FlexRIC](https://gitlab.eurecom.fr/ai-ml-ue-positioning-5g/flexric/-/blob/srs_sm_vae_rfsim/examples/xApp/c/positioning/README.md?ref_type=heads)
 
+### [Integration with RFsim](https://gitlab.eurecom.fr/ai-ml-ue-positioning-5g/flexric/-/blob/srs_sm_vae_rfsim/examples/xApp/c/positioning/README.md?ref_type=heads)
 
-### Integration with RFsim
 
 ## Referenceses
 - https://lilianweng.github.io/posts/2018-08-12-vae/
