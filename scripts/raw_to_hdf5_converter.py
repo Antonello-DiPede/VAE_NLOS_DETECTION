@@ -217,10 +217,10 @@ def convert_raw_to_eurecom_h5(input_path, output_path=None):
 if __name__ == "__main__":
     
     if len(sys.argv) < 2:
-        print("Usage: python raw_to_h5_eurecom.py <input.raw> [output.h5]")
+        print("Usage: python raw_to_hdf5_converter.py <input.raw> [output.h5]")
         print("\nExamples:")
-        print("  python raw_to_h5_eurecom.py data.raw")
-        print("  python raw_to_h5_eurecom.py data.raw output.h5")
+        print("  python raw_to_hdf5_converter.py data.raw")
+        print("  python raw_to_hdf5_converter.py data.raw output.h5")
         sys.exit(1)
     
     input_file = sys.argv[1]
