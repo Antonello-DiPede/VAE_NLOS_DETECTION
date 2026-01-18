@@ -3,6 +3,12 @@
 #==============================================
 #Following: https://djl.ai/docs/pytorch/how_to_convert_your_model_to_torchscript.html
 
+import os
+from pathlib import Path
+SCRIPT_DIR = Path(__file__).resolve().parent
+REPO_ROOT = SCRIPT_DIR.parent
+
+
 import torch
 import torch.nn as nn
 # Definitions of Encoder, Decoder, Sampling, and VAEInference (xApp) excat as in the original model 
@@ -107,7 +113,8 @@ if __name__ == '__main__':
     
     # 2. Load trained weights
     print("[2/5] Loading trained weights...")
-    checkpoint = torch.load('best_vae_model.pth', map_location='cpu')
+    checkpoint = torch.load(REPO_ROOT / 'outputs' / 'best_model.pth', map_location='cpu')
+
     
     # Extract state dict (handle different save formats)
     if 'model_state_dict' in checkpoint:
@@ -136,7 +143,7 @@ if __name__ == '__main__':
     
     # 5. Save the TorchScript model
     print("[5/5] Saving TorchScript model...")
-    traced_script_module.save("../outputs/vae_nlos_model.pt")
+    traced_script_module.save(REPO_ROOT / 'outputs' / 'vae_nlos_model.pt')
     
     print("\n" + "="*50)
     print("CONVERSION COMPLETE!")
