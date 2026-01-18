@@ -28,7 +28,16 @@ The implementation of the beta-vae is inspired by the following paper: [Estimati
 Measurements recorded from 1 Radio Unit (RU) with 4 antennas: 2 in Line-of-Sight (LoS) and 2 in Non-Line-of-Sight (NLoS) conditions.
 
 
-Link: https://drive.google.com/file/d/1pID7Aqy1y4qwL7Nx4MKLVdHahFIcEipk/view?usp=drivesdk
+**Dataset Download:**
+
+Download the `data/` folder from [Google Drive](https://drive.google.com/file/d/1c4NL21VvlzhVM_8BW5miCz2dNo7pjqGG/view?usp=sharing) and place it in the project root directory.
+```
+beta-vae-python/
+├── data/              # ← Download and place here
+├── notebooks/
+├── scripts/
+└── outputs/
+```
 
 The LOS dataset is composed of **76,992 CIR samples** obtained from three raw files:
 
@@ -81,6 +90,12 @@ Before deploying the xApp, the trained PyTorch model must be converted to TorchS
 
 3.  **Verify the conversion:**
     The converted model `outputs/vae_nlos_model.pt` will be available, ready to be loaded by the PyTorch C++ API (LibTorch).
+
+### Dataset Format Conversion (RAW to HDF5)
+
+To use the dataset with C++ applications and FlexRIC, convert `.raw` files to EURECOM-compatible HDF5 format using the conversion script in the `scripts/` directory.
+
+See [`scripts/README.md`](scripts/README.md) for detailed usage instructions.
 
 ### [xApp Deployment with FlexRIC](https://gitlab.eurecom.fr/ai-ml-ue-positioning-5g/flexric/-/blob/srs_sm_vae_rfsim/examples/xApp/c/positioning/README.md?ref_type=heads)
 
