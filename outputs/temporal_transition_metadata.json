@@ -1,0 +1,11 @@
+{
+    "file": "srsT_4trp_los_nlos.raw",
+    "total_measurements": 1358,
+    "transition_detected": true,
+    "transition_index": 189,
+    "transition_method": "majority_vote",
+    "threshold_used": 0.38298967480659485,
+    "pre_transition_los_rate": 0.9973544973544973,
+    "post_transition_nlos_rate": 0.5106928999144568,
+    "score_drop": 0.8769603371620178
+}

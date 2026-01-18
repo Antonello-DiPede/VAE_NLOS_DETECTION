@@ -1,5 +1,7 @@
 data/raw/los
 data/raw/nlos
 *.raw
+*.h5
 
 .venv/
+*.DS_Store
