@@ -1,8 +1,7 @@
 # AI/ML Methods for UE Positioning in 5G O-RAN Framework
 
 Research and development project on AI/ML-based localization in 5G Open RAN (O-RAN) systems. The work focuses on User Equipment (UE) positioning using data-driven models that exploit Channel State Information (CSI) collected from 5G gNBs and processed by the Near Real-Time RIC.
-The project implements a Variational Autoencoder (VAE)-based anomaly detection model for Non-Line-of-Sight (NLOS) mitigation in Ultra-Wideband (UWB) localization systems. The VAE learns LOS signal patterns and identifies NLOS anomalies, which are then integrated into a Time-of-Flight Extended Kalman Filter (TOF-EKF) for adaptive bias correction and variance estimation.
-The approach achieves 85% NLOS detection accuracy and improves tracking precision by ~25%, demonstrating robust generalization across real-world environments.
+The project implements a Variational Autoencoder (VAE)-based anomaly detection model for Non-Line-of-Sight (NLOS) mitigation in Ultra-Wideband (UWB) localization systems. The VAE learns LOS signal patterns and identifies NLOS anomalies. The approach achieves 97.7% NLOS detection accuracy, demonstrating robust generalization across real-world environments.
 
 Developed within the GEO-5G Testbed at EURECOM, as part of the Digital Security & Wireless Communication research program.
 
@@ -26,7 +25,8 @@ The implementation of the beta-vae is inspired by the following paper: [Estimati
 
 ## Dataset
 
-The dataset recorder on 1 RU that has 4 antennas. There are 2 antennas that are always LoS and 2 that are always NLoS. See if you can find features mostly based on the power of each CIR to identify which antennas belongs to which class. In the los files, we only have los; and in the nlos files, the measurements are always nlos.
+Measurements recorded from 1 Radio Unit (RU) with 4 antennas: 2 in Line-of-Sight (LoS) and 2 in Non-Line-of-Sight (NLoS) conditions.
+
 
 Link: https://drive.google.com/file/d/1pID7Aqy1y4qwL7Nx4MKLVdHahFIcEipk/view?usp=drivesdk
 
@@ -38,7 +38,7 @@ The LOS dataset is composed of **76,992 CIR samples** obtained from three raw fi
 
 The NLOS test set consists of **189,840 CIR samples**.
 
-Each sample here contains 1024 samples.
+Each sample here contains 4096 samples.
 
 ## Prerequisetes
 
