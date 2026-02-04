@@ -97,9 +97,9 @@ To use the dataset with C++ applications and FlexRIC, convert `.raw` files to EU
 
 See [`scripts/README.md`](scripts/README.md) for detailed usage instructions.
 
-### [xApp Deployment with FlexRIC](https://gitlab.eurecom.fr/ai-ml-ue-positioning-5g/flexric/-/blob/srs_sm_vae_rfsim/examples/xApp/c/positioning/README.md?ref_type=heads)
+### [xApp Deployment with FlexRIC](https://gitlab.eurecom.fr/ai-ml-ue-positioning-5g/flexric/-/blob/srs_sm_vae/examples/xApp/c/positioning/README.md?ref_type=heads)
 
-### [Integration with RFsim](https://gitlab.eurecom.fr/ai-ml-ue-positioning-5g/flexric/-/blob/srs_sm_vae_rfsim/examples/xApp/c/positioning/README.md?ref_type=heads)
+### [Integration with RFsim](https://gitlab.eurecom.fr/ai-ml-ue-positioning-5g/flexric/-/blob/srs_sm_vae/examples/xApp/c/positioning/README.md?ref_type=heads)
 
 
 ## Referenceses
